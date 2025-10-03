@@ -1,0 +1,469 @@
+{
+  "strength": {
+    "name": "Strength",
+    "order": 1,
+    "baseXP": 13,
+    "seedXpPct": 24,
+    "subsections": [
+      {
+        "key": "upper-body",
+        "name": "Upper Body",
+        "order": 1
+      },
+      {
+        "key": "lower-body",
+        "name": "Lower Body",
+        "order": 2
+      },
+      {
+        "key": "grip",
+        "name": "Grip",
+        "order": 3
+      },
+      {
+        "key": "core",
+        "name": "Core",
+        "order": 4
+      },
+      {
+        "key": "explosive",
+        "name": "Explosive",
+        "order": 5
+      },
+      {
+        "key": "stability",
+        "name": "Stability",
+        "order": 6
+      },
+      {
+        "key": "isometric",
+        "name": "Isometric",
+        "order": 7
+      },
+      {
+        "key": "functional",
+        "name": "Functional",
+        "order": 8
+      },
+      {
+        "key": "bodyweight-mastery",
+        "name": "Bodyweight Mastery",
+        "order": 9
+      },
+      {
+        "key": "tendon-conditioning",
+        "name": "Tendon Conditioning",
+        "order": 10
+      },
+      {
+        "key": "pain-tolerance",
+        "name": "Pain Tolerance",
+        "order": 11
+      }
+    ]
+  },
+  "endurance": {
+    "name": "Endurance",
+    "order": 2,
+    "baseXP": 9,
+    "seedXpPct": 8,
+    "subsections": [
+      {
+        "key": "cardio",
+        "name": "Cardio",
+        "order": 1
+      },
+      {
+        "key": "muscular",
+        "name": "Muscular",
+        "order": 2
+      },
+      {
+        "key": "stamina-energy",
+        "name": "Stamina/Energy",
+        "order": 3
+      },
+      {
+        "key": "recovery",
+        "name": "Recovery",
+        "order": 4
+      },
+      {
+        "key": "functional",
+        "name": "Functional",
+        "order": 5
+      },
+      {
+        "key": "movement-economy",
+        "name": "Movement Economy",
+        "order": 6
+      },
+      {
+        "key": "energy-budgeting",
+        "name": "Energy Budgeting",
+        "order": 7
+      },
+      {
+        "key": "environmental",
+        "name": "Environmental",
+        "order": 8
+      }
+    ]
+  },
+  "agility": {
+    "name": "Agility",
+    "order": 3,
+    "baseXP": 8,
+    "seedXpPct": 0,
+    "subsections": [
+      {
+        "key": "speed",
+        "name": "Speed",
+        "order": 1
+      },
+      {
+        "key": "reaction",
+        "name": "Reaction",
+        "order": 2
+      },
+      {
+        "key": "coordination",
+        "name": "Coordination",
+        "order": 3
+      },
+      {
+        "key": "quickness",
+        "name": "Quickness",
+        "order": 4
+      },
+      {
+        "key": "footwork",
+        "name": "Footwork",
+        "order": 5
+      },
+      {
+        "key": "jump-landing",
+        "name": "Jump & Landing",
+        "order": 6
+      },
+      {
+        "key": "agility-under-fatigue",
+        "name": "Agility Under Fatigue",
+        "order": 7
+      },
+      {
+        "key": "sport-specific",
+        "name": "Sport-Specific",
+        "order": 8
+      }
+    ]
+  },
+  "flexibility-mobility": {
+    "name": "Flexibility & Mobility",
+    "order": 4,
+    "baseXP": 7,
+    "seedXpPct": 5,
+    "subsections": [
+      {
+        "key": "static",
+        "name": "Static",
+        "order": 1
+      },
+      {
+        "key": "dynamic",
+        "name": "Dynamic",
+        "order": 2
+      },
+      {
+        "key": "joint-mobility",
+        "name": "Joint Mobility",
+        "order": 3
+      },
+      {
+        "key": "active",
+        "name": "Active",
+        "order": 4
+      },
+      {
+        "key": "functional-mobility",
+        "name": "Functional Mobility",
+        "order": 5
+      },
+      {
+        "key": "recovery-longevity",
+        "name": "Recovery & Longevity",
+        "order": 6
+      },
+      {
+        "key": "body-awareness-proprioception",
+        "name": "Body Awareness & Proprioception",
+        "order": 7
+      }
+    ]
+  },
+  "balance-stability": {
+    "name": "Balance & Stability",
+    "order": 5,
+    "baseXP": 7,
+    "seedXpPct": 0,
+    "subsections": [
+      {
+        "key": "static",
+        "name": "Static",
+        "order": 1
+      },
+      {
+        "key": "dynamic",
+        "name": "Dynamic",
+        "order": 2
+      },
+      {
+        "key": "proprioception",
+        "name": "Proprioception",
+        "order": 3
+      },
+      {
+        "key": "stability-under-load",
+        "name": "Stability Under Load",
+        "order": 4
+      },
+      {
+        "key": "reactive",
+        "name": "Reactive",
+        "order": 5
+      },
+      {
+        "key": "sensory-balance",
+        "name": "Sensory Balance",
+        "order": 6
+      }
+    ]
+  },
+  "health-vitality": {
+    "name": "Health & Vitality",
+    "order": 6,
+    "baseXP": 6,
+    "seedXpPct": 0,
+    "subsections": [
+      {
+        "key": "sleep-recovery",
+        "name": "Sleep & Recovery",
+        "order": 1
+      },
+      {
+        "key": "nutrition",
+        "name": "Nutrition",
+        "order": 2
+      },
+      {
+        "key": "body-composition",
+        "name": "Body Composition",
+        "order": 3
+      },
+      {
+        "key": "injury-prevention",
+        "name": "Injury Prevention",
+        "order": 4
+      },
+      {
+        "key": "immune-vital-energy",
+        "name": "Immune & Vital Energy",
+        "order": 5
+      },
+      {
+        "key": "lifestyle-health",
+        "name": "Lifestyle Health",
+        "order": 6
+      },
+      {
+        "key": "biomarkers",
+        "name": "Biomarkers",
+        "order": 7
+      },
+      {
+        "key": "aesthetics-presentation",
+        "name": "Aesthetics & Presentation",
+        "order": 8
+      },
+      {
+        "key": "recovery-regeneration",
+        "name": "Recovery & Regeneration",
+        "order": 9
+      },
+      {
+        "key": "holistic-integration",
+        "name": "Holistic Integration",
+        "order": 10
+      },
+      {
+        "key": "longevity-tests",
+        "name": "Longevity Tests",
+        "order": 11
+      },
+      {
+        "key": "healing-regeneration",
+        "name": "Healing & Regeneration",
+        "order": 12
+      }
+    ]
+  },
+  "performance": {
+    "name": "Performance",
+    "order": 7,
+    "baseXP": 8,
+    "seedXpPct": 0,
+    "subsections": [
+      {
+        "key": "explosiveness",
+        "name": "Explosiveness",
+        "order": 1
+      },
+      {
+        "key": "power-output",
+        "name": "Power Output",
+        "order": 2
+      },
+      {
+        "key": "sport-performance",
+        "name": "Sport Performance",
+        "order": 3
+      },
+      {
+        "key": "skill-transfer",
+        "name": "Skill Transfer",
+        "order": 4
+      },
+      {
+        "key": "peak-testing",
+        "name": "Peak Testing",
+        "order": 5
+      },
+      {
+        "key": "cognitive-reactive",
+        "name": "Cognitive/Reactive",
+        "order": 6
+      },
+      {
+        "key": "breath-control-energy",
+        "name": "Breath Control & Energy",
+        "order": 7
+      },
+      {
+        "key": "nervous-system-training",
+        "name": "Nervous System Training",
+        "order": 8
+      },
+      {
+        "key": "flow-under-fatigue",
+        "name": "Flow Under Fatigue",
+        "order": 9
+      },
+      {
+        "key": "breathing-under-stress",
+        "name": "Breathing Under Stress",
+        "order": 10
+      }
+    ]
+  },
+  "specialized-skills": {
+    "name": "Specialized Skills",
+    "order": 8,
+    "baseXP": 10,
+    "seedXpPct": 0,
+    "subsections": [
+      {
+        "key": "martial-arts-combat",
+        "name": "Martial Arts & Combat",
+        "order": 1
+      },
+      {
+        "key": "sports-specific",
+        "name": "Sports-Specific",
+        "order": 2
+      },
+      {
+        "key": "functional-strength",
+        "name": "Functional Strength",
+        "order": 3
+      },
+      {
+        "key": "survival-skills",
+        "name": "Survival Skills",
+        "order": 4
+      },
+      {
+        "key": "occupational-lifestyle",
+        "name": "Occupational & Lifestyle",
+        "order": 5
+      },
+      {
+        "key": "parkour-flipping",
+        "name": "Parkour/Flipping",
+        "order": 6
+      },
+      {
+        "key": "tactical-applied",
+        "name": "Tactical & Applied",
+        "order": 7
+      },
+      {
+        "key": "dexterity-fine-motor",
+        "name": "Dexterity & Fine Motor",
+        "order": 8
+      },
+      {
+        "key": "hybrid-integration",
+        "name": "Hybrid Integration",
+        "order": 9
+      },
+      {
+        "key": "environmental-terrain",
+        "name": "Environmental & Terrain",
+        "order": 10
+      },
+      {
+        "key": "expressive-flow",
+        "name": "Expressive Flow",
+        "order": 11
+      },
+      {
+        "key": "cognitive-physical",
+        "name": "Cognitive-Physical",
+        "order": 12
+      },
+      {
+        "key": "applied-real-world",
+        "name": "Applied Real-World",
+        "order": 13
+      }
+    ]
+  },
+  "integrated-mastery-capstone": {
+    "name": "Integrated Mastery / Capstone",
+    "order": 9,
+    "baseXP": 12,
+    "seedXpPct": 0,
+    "subsections": [
+      {
+        "key": "hybrid-tests",
+        "name": "Hybrid Tests",
+        "order": 1
+      },
+      {
+        "key": "adventure-expeditions",
+        "name": "Adventure/Expeditions",
+        "order": 2
+      },
+      {
+        "key": "competition-showcase",
+        "name": "Competition/Showcase",
+        "order": 3
+      },
+      {
+        "key": "heroic-extreme-feats",
+        "name": "Heroic/Extreme Feats",
+        "order": 4
+      }
+    ]
+  }
+}

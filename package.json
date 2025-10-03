@@ -1,0 +1,25 @@
+{
+  "name": "leveling-monorepo",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "apps/native",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n web,server -c cyan,magenta \"npm run -w client dev\" \"npm run -w server dev\"",
+    "dev:web": "npm run -w client dev",
+    "dev:server": "npm run -w server dev",
+    "dev:native": "npm run -w apps/native start",
+    "build:web": "npm run -w client build",
+    "build:server": "npm run -w server build || true",
+    "build:native": "npm run -w apps/native build || true",
+
+    "seed:body": "npm run -w server seed:body",
+    "seed:reset": "npm run -w server seed:reset"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

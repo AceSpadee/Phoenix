@@ -1,0 +1,121 @@
+/* ========== Global base ========== */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+:root{
+  --bg:#0b0f14;
+  --panel:#111a2e;
+  --text:#e6eef6;
+  --muted:#9fb0c0;
+  --line:#1b2432;
+  --accent:#ff79f6;     /* primary accent */
+  --accent-2:#6ad7ff;   /* secondary accent for gradients */
+}
+
+/* Theme hooks (you can tweak these later) */
+.theme-aurora {
+  --accent:#ff79f6;
+  --accent-2:#6ad7ff;
+  --glow-1: rgba(102,179,255,.10);
+  --glow-2: rgba(255,121,246,.10);
+}
+.theme-cyberpunk {
+  --accent:#00ffd0;
+  --accent-2:#7dff00;
+  --glow-1: rgba(0,255,208,.12);
+  --glow-2: rgba(125,255,0,.10);
+}
+
+/* Background canvas */
+body { background: var(--bg); color: var(--text); }
+.cp-bg{
+  background:
+    radial-gradient(1200px 600px at 10% -10%, var(--glow-1), transparent 60%),
+    radial-gradient(800px 600px at 90% 0%, var(--glow-2), transparent 55%),
+    var(--bg);
+}
+
+/* ========== Reusable atoms ========== */
+.glass { background: rgba(255,255,255,.03); border:1px solid var(--line); border-radius:12px; }
+.pill  { border:1px solid var(--line); border-radius:999px; padding:.18rem .6rem; font-size:.8rem; color:var(--text); background:rgba(255,255,255,.03) }
+.chip  { border:1px solid var(--line); border-radius:8px; padding:.22rem .5rem; font-size:.8rem; color:var(--muted); background:rgba(255,255,255,.03) }
+.lock  { opacity:.65; filter:saturate(.7); }
+
+.btn-ghost { border-color: var(--line) !important; background: transparent; }
+.btn-ghost:hover { background: color-mix(in oklab, var(--accent) 12%, transparent); }
+
+/* Simple progress bar container */
+.bar { height:12px; border:1px solid var(--line); border-radius:999px; background: rgba(255,255,255,.04); overflow:hidden; }
+.bar > div { height:100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+
+/* Minor text styles */
+.sub   { color: var(--muted); font-size:.9rem }
+.head  { font-weight:600; letter-spacing:.2px }
+
+/* ========== Guild Board scope (.gb …) ========== */
+.gb .card-gb {
+  border:1px solid var(--line); border-radius:16px;
+  background: linear-gradient(180deg, rgba(17,26,46,.9), rgba(17,26,46,.82));
+  box-shadow: 0 10px 30px rgba(0,0,0,.25), inset 0 0 0 1px rgba(255,255,255,.03);
+}
+
+/* Radar */
+.gb .radar-wrap { position: relative; width: 100%; max-width: 340px; margin: 0 auto; }
+.gb .radar-svg { width: 100%; height: auto; display: block; }
+.gb .radar-grid { stroke: var(--line); stroke-dasharray: 3 3; fill: none; opacity: .9; }
+.gb .radar-axis { stroke: var(--line); stroke-dasharray: 2 4; }
+.gb .radar-fill { fill: url(#gbGradient); fill-opacity: .22; stroke: var(--accent); stroke-width: 2; }
+.gb .radar-vertex { stroke-width: 0; }
+.gb .radar-vertex.glow { filter: drop-shadow(0 0 6px rgba(255,255,255,.5)) drop-shadow(0 0 12px rgba(255,255,255,.35)); }
+.gb .radar-label { font-size: .8rem; text-anchor: middle; }
+
+/* Gate Meter */
+.gb .gate-meter { display:flex; gap:6px }
+.gb .gate-meter .seg { flex:1; height:10px; border-radius:999px; border:1px solid var(--line); background:rgba(255,255,255,.06) }
+
+/* Quest Board focus & highlights */
+.gb .dim { opacity: .55; transition: opacity .2s ease; }
+.gb .mq-highlight { box-shadow: 0 0 0 1px var(--accent) inset, 0 0 24px color-mix(in oklab, var(--accent) 12%, transparent); }
+.gb .chip-on { background: color-mix(in oklab, var(--accent) 12%, transparent); border-color: var(--accent); color: var(--text); }
+
+/* Achievements scroller */
+.gb .ach-line { display:flex; gap:.5rem; overflow:auto; padding-bottom:.25rem; }
+
+/* Sticky run bar */
+.gb .runbar { position: sticky; top: 0; z-index: 1020;
+  background: linear-gradient(180deg, rgba(17,26,46,.96), rgba(17,26,46,.92));
+  border-bottom: 1px solid var(--line);
+}
+
+/* Top-right corner summary group */
+.gb .gb-header { position: relative; }
+.gb .gb-header .corner-group {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: min(65%, 720px);
+}
+@media (max-width: 576px) {
+  .gb .gb-header .corner-group {
+    position: static;
+    margin-top: .5rem;
+    justify-content: flex-start;
+  }
+}
+
+/* Toast */
+.gb .toaster { position: fixed; top: 12px; left:50%; transform: translateX(-50%);
+  background: rgba(20,28,48,.95); color: var(--text); border: 1px solid var(--line);
+  border-radius: 10px; padding: .5rem .8rem; z-index: 9999;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35), inset 0 0 0 1px rgba(255,255,255,.03);
+  animation: toastpop .15s ease-out;
+}
+@keyframes toastpop { from { transform: translateX(-50%) scale(.98); opacity:.0 } to { transform: translateX(-50%) scale(1); opacity:1 } }
+
+@media (prefers-reduced-motion: reduce) {
+  .gb .mq-highlight { box-shadow: 0 0 0 1px var(--accent) inset; }
+  .gb .toaster { animation: none; }
+}

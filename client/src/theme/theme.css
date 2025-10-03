@@ -1,0 +1,126 @@
+:root { --radius: 14px; --shadow-soft: 0 4px 24px rgba(0,0,0,.25); }
+
+/* ---------------- AURORA ---------------- */
+.theme-aurora {
+  /* your design tokens */
+  --bg: #0b1220; --bg2: #0e1424; --card: #111a2e; --line: #1e2a46;
+  --text: #f4f7ff;            /* brighter body text */
+  --muted: #cfd8fb;           /* brighter secondary text */
+  --primary: #5b6cff; --accent: #6ad7ff;
+  --warn: #ffb84d; --success: #38f0a0; --danger: #ff6b91;
+
+  /* OVERRIDE BOOTSTRAP TEXT VARIABLES */
+  --bs-body-color: var(--text);
+  --bs-heading-color: var(--text);
+  --bs-secondary-color: var(--muted);       /* used by .text-body-secondary, helpers */
+  --bs-secondary-rgb: 207,216,251;          /* used by .text-secondary (rgb-based) */
+  --bs-body-bg: transparent;
+  --bs-border-color: var(--line);
+  --bs-link-color: var(--accent);
+  --bs-link-hover-color: #a6e6ff;
+  color-scheme: dark; /* better form controls on dark bg */
+}
+
+/* works whether .cp-bg is a child or same element */
+.theme-aurora .cp-bg,
+.theme-aurora.cp-bg {
+  background: radial-gradient(1200px 700px at 90% -10%, rgba(106,215,255,.06), transparent),
+              linear-gradient(180deg, var(--bg), var(--bg2));
+  color: var(--text);
+}
+
+/* cards */
+.theme-aurora .card, .theme-aurora .cp-card, .theme-aurora .cp-glass {
+  background: linear-gradient(180deg, rgba(17,26,46,.96), rgba(17,26,46,.88));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft), inset 0 0 0 1px rgba(255,255,255,.02);
+}
+
+/* navbar */
+.theme-aurora .navbar {
+  background: linear-gradient(180deg, rgba(10,16,30,.9), rgba(10,16,30,.85))!important;
+  border-bottom: 1px solid var(--line)!important;
+}
+
+/* badges & buttons */
+.theme-aurora .cp-badge { background: #1b2440; color: var(--text); border: 1px solid var(--line); border-radius: 999px; padding: .2rem .6rem; }
+.theme-aurora .btn { border-radius: 10px; }
+.theme-aurora .btn-primary { background: var(--primary); border-color: var(--primary); }
+.theme-aurora .btn-outline-secondary { border-color: var(--line); color: var(--text); }
+.theme-aurora .btn-outline-secondary:hover { background: rgba(91,108,255,.12); }
+
+/* progress */
+.theme-aurora .progress.cp-progress { height: 10px; background: #0f1730; border: 1px solid var(--line); }
+.theme-aurora .progress-bar.bg-success { background: linear-gradient(90deg, var(--accent), #a6e6ff)!important; }
+.theme-aurora .progress-bar.bg-warning { background: linear-gradient(90deg, var(--warn), #ffd79a)!important; }
+.theme-aurora .progress-bar.bg-secondary { background: linear-gradient(90deg, #8ea0ff, #c9d2ff)!important; }
+
+/* brighter helpers / small text */
+.theme-aurora .text-secondary,
+.theme-aurora .text-muted,
+.theme-aurora small,
+.theme-aurora .form-text { color: var(--muted) !important; }
+
+.theme-aurora .form-control,
+.theme-aurora .form-select { color: var(--text); background-color: #0f1730; border-color: var(--line); }
+
+.theme-aurora ::placeholder { color: #b8c6ee !important; }
+
+/* ---------------- CYBERPUNK ---------------- */
+.theme-cyberpunk {
+  --bg:#0b0411; --bg2:#0c0017; --card:#12061f; --line:#351a4d;
+  --text:#fff6ff;             /* brighter body text */
+  --muted:#f0ddff;            /* brighter secondary text */
+  --primary:#00c8ff; --accent:#ff2dfc;
+  --warn:#ffd60a; --success:#00ffa3; --danger:#ff3b81;
+
+  /* OVERRIDE BOOTSTRAP TEXT VARIABLES */
+  --bs-body-color: var(--text);
+  --bs-heading-color: var(--text);
+  --bs-secondary-color: var(--muted);
+  --bs-secondary-rgb: 240,221,255;
+  --bs-body-bg: transparent;
+  --bs-border-color: var(--line);
+  --bs-link-color: var(--accent);
+  --bs-link-hover-color: #ff9af9;
+  color-scheme: dark;
+}
+
+.theme-cyberpunk .cp-bg,
+.theme-cyberpunk.cp-bg {
+  background:
+    radial-gradient(1200px 600px at 120% -10%, rgba(255,45,252,.12), transparent 60%),
+    radial-gradient(1000px 700px at -10% 120%, rgba(0,200,255,.12), transparent 60%),
+    linear-gradient(180deg, var(--bg), var(--bg2));
+  color: var(--text);
+}
+
+.theme-cyberpunk .card, .theme-cyberpunk .cp-card, .theme-cyberpunk .cp-glass {
+  background: linear-gradient(180deg, rgba(18,6,31,.92), rgba(18,6,31,.75));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 0 0 1px rgba(53,26,77,.6), 0 0 28px rgba(255,45,252,.08), 0 0 28px rgba(0,200,255,.08);
+}
+
+.theme-cyberpunk .progress.cp-progress { height: 10px; background: rgba(53,26,77,.55); border: 1px solid var(--line); }
+.theme-cyberpunk .progress-bar.bg-success { background: linear-gradient(90deg, var(--primary), #7deaff)!important; }
+.theme-cyberpunk .progress-bar.bg-warning { background: linear-gradient(90deg, var(--accent), #ff87ff)!important; }
+
+/* brighter helpers / small text */
+.theme-cyberpunk .text-secondary,
+.theme-cyberpunk .text-muted,
+.theme-cyberpunk small,
+.theme-cyberpunk .form-text { color: var(--muted) !important; }
+
+.theme-cyberpunk .form-control,
+.theme-cyberpunk .form-select { color: var(--text); background-color: #180a28; border-color: var(--line); }
+
+.theme-cyberpunk ::placeholder { color: #f0ddff !important; }
+
+/* Shared */
+.scanlines{
+  position:fixed; inset:0; pointer-events:none; z-index:50;
+  background: repeating-linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.035) 1px, rgba(0,0,0,0) 2px, rgba(0,0,0,0) 4px);
+  mix-blend-mode:overlay; opacity:.15;
+}
